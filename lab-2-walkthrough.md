@@ -17,3 +17,9 @@ Figure 2-2:
 
 
 Outline your plan to implement Part 2.1
+
+As of now, xv6 puts code into page 0
+
+if you dereference a null pointer when you have code in page 0, you won't get an error
+
+SO, you have to free the space of page 0 (make page 0 invalid) by moving the code out of it (e.g. shifting everything up one page) and then it is simply a matter of changing error messages
