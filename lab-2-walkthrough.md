@@ -12,9 +12,9 @@ mappages():
 mappages installs mappings into a page table for a range of virtual addresses to a corresponding range of physical addresses.
 
 
-Figure 2-2:
+Operation of Figure 2-2:
 
-
+Before entering the trapframe, the processor saves user mode registers (if applicable). Then, when the trap code is done, the processor restores the user mode processor register when the kernel returns to the current process, so that the processor can continue exactly as it was when the trap started.
 
 Outline your plan to implement Part 2.1
 
